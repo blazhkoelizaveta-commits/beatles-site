@@ -1,0 +1,93 @@
+ body {
+     font-family: Arial, sans-serif;
+     margin: 0;
+     padding: 0;
+ }
+
+ /* Верхній колонтитул */
+ .header {
+     background-color: #333;
+     color: white;
+     padding: 20px;
+     text-align: center;
+ }
+
+ /* Меню */
+ .nav {
+     background-color: #444;
+     padding: 10px;
+     text-align: center;
+ }
+
+ .nav a {
+     color: white;
+     text-decoration: none;
+     margin: 0 15px;
+ }
+
+ .nav a:hover {
+     text-decoration: underline;
+ }
+
+ /* Основний контейнер */
+ .container {
+     display: flex;
+     min-height: 500px;
+ }
+
+ /* Бічна колонка */
+ .sidebar {
+     width: 25%;
+     background-color: #f4f4f4;
+     padding: 20px;
+ }
+
+ /* Основний вміст */
+ .main-content {
+     width: 75%;
+     padding: 20px;
+     background-color: #fff;
+ }
+
+ /* Нижній колонтитул */
+ .footer {
+     background-color: #333;
+     color: white;
+     text-align: center;
+     padding: 15px;
+ }
+
+
+ .button {
+     background-color: #007BFF;
+     color: white;
+     padding: 10px 20px;
+     border: none;
+     border-radius: 5px;
+     text-decoration: none;
+ }
+
+ .button:hover {
+     background-color: #0056b3;
+ }
+
+ input,
+ textarea {
+     width: 100%;
+     padding: 8px;
+     margin-top: 8px;
+     margin-bottom: 16px;
+     border: 1px solid #ccc;
+     border-radius: 4px;
+ }
+
+  .button_contact{
+            background-color: #28a745;
+            color: white;
+            padding: 10px 15px;
+            border: none;
+            border-radius: 5px;
+        }
+        .button_contact:hover {
+            background-color: #218838;
+        }
